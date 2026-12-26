@@ -1,10 +1,10 @@
-a=int(input("enter a value:"))
-b=int(input("enter b value "))
+a=int(input("Enter a value:"))
+b=int(input("Enter b value "))
 print("1.addition")
 print("2.subtraction")
 print("3.multiplication")
 print("4.division")
-choice=int(input("enter your choice:"))
+choice=int(input("Enter your choice:"))
 if choice==1:
 	c=a+b
 	print(c)
